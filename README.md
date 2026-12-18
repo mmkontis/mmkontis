@@ -6,7 +6,7 @@ I build AI that talks with people: lifelike AI avatars that interview job candid
 
 ## Humanlike AI
 
-[Humanlike AI](https://humanlike.co) is a Greek artificial intelligence company, founded in 2024, with its team in Athens. We make AI avatars and AI employees for hiring, work and learning.
+[Humanlike AI](https://humanlike.co) is a Greek artificial intelligence company, founded in 2024, with its team in Athens. We make AI avatars and AI employees for hiring, work and learning. Our open source work is on GitHub at [humanlike-co](https://github.com/humanlike-co).
 
 - **[AI recruiter](https://humanlike.co/hiring)**: free for hiring teams. A lifelike AI avatar interviews every applicant on video in 30+ languages, at any hour, and you get scorecards, transcripts and a ranked shortlist.
 - **[Coworker](https://humanlike.co/coworker)**: an AI voice assistant and dictation app. Speak to write emails and messages in 147+ languages, chat with AI and get computer work done by voice.
@@ -19,7 +19,7 @@ Humanlike completed the 2026 OpenAI Accelerator, takes part in EnvolveXL and is 
 
 | Project | What it does |
 | --- | --- |
-| [humanlike-claude-plugins](https://github.com/mmkontis/humanlike-claude-plugins) | Humanlike plugin for Claude Code, Cowork and claude.ai. Run your hiring pipeline, jobs and candidate reviews with AI. |
+| [humanlike-claude-plugins](https://github.com/humanlike-co/humanlike-claude-plugins) | Humanlike plugin for Claude Code, Cowork and claude.ai. Run your hiring pipeline, jobs and candidate reviews with AI. |
 | [coworker-code-client](https://github.com/mmkontis/coworker-code-client) | Coworker Code for Windows and Linux, a desktop app for working with Claude Code. |
 | [coworker-windows](https://github.com/mmkontis/coworker-windows) | Coworker for Windows: voice dictation and AI assistant (WinUI 3). |
 | [tziroi-claude-plugins](https://github.com/mmkontis/tziroi-claude-plugins) | Tziroi.gr for Claude. Research Greek companies, reviewed annual accounts and public GEMI filings. |
@@ -44,4 +44,4 @@ I work with realtime voice and video AI (LiveKit, ElevenLabs, Cartesia), AI agen
 
 ## Links
 
-[humanlike.co](https://humanlike.co) · [LinkedIn](https://www.linkedin.com/in/minas-marios-kontis) · [Instagram](https://www.instagram.com/minasmarios) · [Humanlike on LinkedIn](https://www.linkedin.com/company/humanlikeco) · [Humanlike on X](https://x.com/humanlikeco) · [Humanlike on YouTube](https://www.youtube.com/@humanlikeco) · [Crunchbase](https://www.crunchbase.com/organization/humanlike-ai) · hello@humanlike.co
+[humanlike.co](https://humanlike.co) · [LinkedIn](https://www.linkedin.com/in/minas-marios-kontis) · [Instagram](https://www.instagram.com/minasmarios) · [Humanlike on LinkedIn](https://www.linkedin.com/company/humanlikeco) · [Humanlike on GitHub](https://github.com/humanlike-co) · [Humanlike on X](https://x.com/humanlikeco) · [Humanlike on YouTube](https://www.youtube.com/@humanlikeco) · [Crunchbase](https://www.crunchbase.com/organization/humanlike-ai) · hello@humanlike.co
